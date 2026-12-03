@@ -49,17 +49,17 @@ const gameController = (() => {
       }
     }
 
-    const playRound = (index, mark) =>{
-      if(gameBoard.setMark(index, mark)){
+    const playRound = (index) =>{
+      if(gameBoard.setMark(index, currentPlayer.mark())){
         switchTurn()
       }
     }
     return {getCurrentPlayer, switchTurn, playRound};
 })();
 
-gameController.playRound(0);
-gameController.playRound(0);
-gameController.playRound(4);
+gameController.playRound(0,);
+gameController.playRound(0,);
+gameController.playRound(4,);
 
 console.log(gameBoard.getBoard())
 console.log(gameController.getCurrentPlayer().name)
